@@ -2,7 +2,7 @@ pymupdf==1.22.5
 sentence-transformers==2.2.2
 faiss-cpu==1.7.4
 openai==1.3.7
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 numpy==1.24.3
 tqdm==4.66.1
 termcolor==2.3.0
